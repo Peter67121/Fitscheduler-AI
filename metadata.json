@@ -1,0 +1,6 @@
+{
+  "name": "FitScheduler AI - Entrenador y Gestor de Horarios",
+  "description": "Asistente inteligente de gestión del tiempo y entrenador deportivo para estudiantes y atletas. Optimiza horarios, adapta entrenamientos ante exámenes y eventos, y motiva con FitPoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
